@@ -403,12 +403,29 @@
 
     <main class="news-grid">
 
+        <!-- Latest media feature. Add an approved portrait to images/news-science-policy.jpg.
+             If the image is unavailable, the featured article remains visible without it. -->
         <article class="news-card featured">
+            <div class="card-img-wrap">
+                <img src="images/news-science-policy.jpg" alt="Mahshid Ahmadian, Virginia Sea Grant–AMS Policy Fellow" onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="card-body">
+                <span class="badge">Featured</span>
+                <p class="news-meta"><span class="outlet">AMS Headlines — American Meteorological Society</span> · November 13, 2026</p>
+                <h2><a href="https://headlines.ametsoc.org/2026/11/13/from-science-to-policy/" target="_blank" rel="noopener">Applying Data Science to Public Health and Policy</a></h2>
+                <p class="excerpt">Featured alongside Becky Rose in a profile of the AMS Policy Fellowship. I discuss how I use my background in statistics and data science to study wildfire smoke and public health, and communicate research findings to decision-makers.</p>
+                <blockquote>“For me, good research combines rigorous methods with a clear understanding of the problem it’s trying to solve.”</blockquote>
+                <div class="card-actions">
+                    <a class="read-link" href="https://headlines.ametsoc.org/2026/11/13/from-science-to-policy/" target="_blank" rel="noopener">Continue Reading <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </article>
+
+        <article class="news-card">
             <div class="card-img-wrap">
                 <img src="images/news-ams.jpeg" alt="Mahshid Ahmadian in front of the U.S. Capitol in Washington, DC" onerror="this.parentElement.style.display='none'">
             </div>
             <div class="card-body">
-                <span class="badge">Featured</span>
                 <p class="news-meta"><span class="outlet">AMS Headlines — American Meteorological Society</span> · June 26, 2026</p>
                 <h2><a href="https://headlines.ametsoc.org/2026/06/26/ams-and-virginia-sea-grant-launch-new-policy-fellowship/" target="_blank" rel="noopener">AMS and Virginia Sea Grant Launch New Policy Fellowship</a></h2>
                 <p class="excerpt">Selected through a national competitive process as the inaugural VASG–AMS Fellow, bringing statistical modeling and data science expertise to the AMS Policy Program — where evidence on weather, water, climate, and coastal resilience informs national decision-making.</p>
